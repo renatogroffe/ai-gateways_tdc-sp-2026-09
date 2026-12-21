@@ -19,9 +19,9 @@ Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificia
 
 Total de participantes: **1000 pessoas (estimativa)** 
 
-Número de participantes - presencial: **250 pessoas (estimativa)**
+Número de participantes - presencial: **200 pessoas (estimativa)**
 
-Número de participantes - online: **750 pessoas (estimativa)**
+Número de participantes - online: **800 pessoas (estimativa)**
 
 Site do evento: **https://thedevconf.com/tdc/2026/sao-paulo/trilha-engenharia-de-ia**
 
