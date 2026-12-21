@@ -1,6 +1,10 @@
 # ai-gateways_tdc-sp-2026-09
 Conteúdos da apresentação "AI Gateways: mais segurança e maior governança em suas soluções de Inteligência Artificial!".
 
+Exemplos discutidos durante a apresentação:
+* AI Gateway com APISIX + OpenBao (secrets) + OpenTelemetry + Langfuse (Observabilidade) + Microsoft Foundry + Google Vertex: https://github.com/renatogroffe/apisix-ai-gateway-openbao-foundry-vertex-otel-langfuse-grafana-prometheus-dockercompose
+* Implementando guardrails com NVIDIA NeMo Guardrails: https://github.com/renatogroffe/nvidianemoguardrails-microsoftfoundry-otel-grafana-dockercompose
+
 ---
 
 ## Informações sobre o evento
@@ -11,7 +15,7 @@ Evento: **TDC São Paulo 2026**
 
 Data: **24/09/2026 (quinta-feira)**
 
-Tecnologias e tópicos abordados: **????????????????????? Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
+Tecnologias e tópicos abordados: **AI Gateways, APISIX, Inteligência Artificial, Cybersegurança, LLMs, Segurança, OpenBao, Azure APIM, Azure AI Gateway, Kong, Lite LLM, Grafana, OpenTelemetry, Prometheus, Kubernetes, Docker, Docker Compose, OpenTelemetry, Prometheus, Loki, Microsoft Foundry, Google Vertex, NVIDIA NeMo Guardrails, Langfuse...**
 
 Total de participantes: **1000 pessoas (estimativa)** 
 
