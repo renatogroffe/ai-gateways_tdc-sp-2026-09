@@ -37,13 +37,22 @@ Deixo aqui meus agradecimentos ao **Wellington Cruz**, ao **Henrique Eduardo (Mi
 
 ![Renato e Machel palestrando 3](img/renato-machel-49.jpg)
 
+![Renato e Machel palestrando 4](img/renato-machel-01.jpeg)
+
+![Renato e Machel palestrando 5](img/renato-machel-02.jpeg)
+
+![Renato e Machel palestrando 6](img/renato-machel-18.jpeg)
 
 
-1
 
-2
 
-18
+
+![Renato e Machel palestrando 7](img/renato-machel-49.jpg)
+
+![Renato e Machel palestrando 8](img/renato-machel-49.jpg)
+
+![Renato e Machel palestrando 9](img/renato-machel-49.jpg)
+
 
 19
 
