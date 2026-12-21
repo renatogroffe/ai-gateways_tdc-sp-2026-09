@@ -30,3 +30,7 @@ Para acessar todas as fotos desta apresentação clique neste [**link**](img/).
 Deixo aqui meus agradecimentos ao **Wellington Cruz**, ao **Henrique Eduardo (Microsoft MVP)**, ao **Sérgio Gama** e ao **Sergio Polimante**, que coordenaram a **trilha de Engenharia de IA** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
 
 ---
+
+![Público 1](img/publico-01.jpeg)
+
+![Público 2](img/publico-02.jpeg)
