@@ -34,3 +34,7 @@ Deixo aqui meus agradecimentos ao **Wellington Cruz**, ao **Henrique Eduardo (Mi
 ![Público 1](img/publico-01.jpeg)
 
 ![Público 2](img/publico-02.jpeg)
+
+![Site 1](img/site-tdc-01.png)
+
+![Detalhes da palestra no Site 1](img/site-tdc-02.png)
