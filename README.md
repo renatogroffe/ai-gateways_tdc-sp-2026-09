@@ -9,7 +9,7 @@ Título da apresentação: **AI Gateways: mais segurança e maior governança em
 
 Evento: **TDC São Paulo 2026**
 
-Data: **23/09/2026 (quarta-feira)**
+Data: **24/09/2026 (quinta-feira)**
 
 Tecnologias e tópicos abordados: **????????????????????? Microservices, Containers, Kubernetes, Cloud Computing, Cloud Native, Dapr, Docker, Engenharia de Software, Observabilidade, Monitoramento, Redis, PostgreSQL, Inteligência Artificial, .NET, C#, ASP.NET Core, Microsoft Azure, Grafana, Prometheus, Tempo, OpenTelemetry, Loki, Azure Container Apps, Java, Node.js, Python, Linux...**
 
@@ -19,7 +19,7 @@ Número de participantes - presencial: **250 pessoas (estimativa)**
 
 Número de participantes - online: **750 pessoas (estimativa)**
 
-Site do evento: **https://thedevconf.com/tdc/2026/sao-paulo/trilha-apis-e-microservices**
+Site do evento: **https://thedevconf.com/tdc/2026/sao-paulo/trilha-engenharia-de-ia**
 
 Local: **PRO MAGNO Centro de Eventos - Avenida Professora Ida Kolb, 513 - Jardim das Laranjeiras - São Paulo-SP - CEP: 02518-000**
 
@@ -27,6 +27,6 @@ Esta palestra foi realizada em conjunto com meu amigo **Carlos Machel (Microsoft
 
 Para acessar todas as fotos desta apresentação clique neste [**link**](img/).
 
-Deixo aqui meus agradecimentos ao **Claudio Eduardo de Oliveira**, à **Damiana Costa**, ao **Sandro Giacomozzi** e ao **Vinicius Clímaco (Microsoft MVP)**, que coordenaram a **trilha de APIs e Microservices** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
+Deixo aqui meus agradecimentos ao **Wellington Cruz**, ao **Henrique Eduardo (Microsoft MVP)**, ao **Sérgio Gama** e ao **Sergio Polimante**, que coordenaram a **trilha de Engenharia de IA** e nos deram todo o apoio para que palestrássemos nesta edição do **TDC**.
 
 ---
